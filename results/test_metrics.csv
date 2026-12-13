@@ -1,0 +1,5 @@
+model,MAE,RMSE,R2,MAE_pct_of_mean
+"KNN (k=5, distance) - tuned",173.8,244.8,0.9,6.8
+"KNN (k=15, distance) - original setting",181.8,250.5,0.895,7.1
+Naive: yesterday's value,430.0,575.6,0.447,16.9
+Seasonal naive: same weekday last week,208.2,293.8,0.856,8.2

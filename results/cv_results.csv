@@ -1,0 +1,15 @@
+n_neighbors,weights,cv_MAE,cv_MAE_std
+5,distance,574.1,411.7
+5,uniform,579.0,409.6
+3,distance,579.9,408.5
+3,uniform,580.8,407.3
+7,distance,581.2,416.3
+7,uniform,590.9,411.8
+10,distance,604.9,420.9
+10,uniform,620.1,417.5
+15,distance,626.4,418.3
+15,uniform,647.0,412.4
+20,distance,649.9,413.2
+20,uniform,674.2,408.0
+30,distance,683.4,419.9
+30,uniform,715.1,417.0
